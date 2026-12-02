@@ -1,0 +1,14 @@
+dream_places=['lijiang','xishuangbanna','yili','dali','beijing']
+print(dream_places)
+print(sorted(dream_places))
+print(dream_places)
+print(sorted(dream_places,reverse=True))#列表内置方法为列表名.sort(),sorted是Python内置函数，需要把列表名放入括号内
+print(dream_places)
+dream_places.reverse()#需要先反转再打印
+print(dream_places)
+dream_places.reverse()
+print(dream_places)
+dream_places.sort()
+print(dream_places)
+dream_places.sort(reverse=True)
+print(dream_places)
